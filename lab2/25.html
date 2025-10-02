@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bài 2.5 – Tạo bảng theo mẫu</title>
+  </head>
+  <body style="font-family: Arial">
+    <table
+      border="1"
+      width="600"
+      cellspacing="0"
+      cellpadding="5"
+      style="border-collapse: collapse; text-align: center"
+    >
+      <!-- Tiêu đề -->
+      <tr style="background-color: #00ff00; font-weight: bold; font-size: 18px">
+        <td colspan="5">KẾT QUẢ HỌC TẬP</td>
+      </tr>
+
+      <!-- Hàng tên cột -->
+      <tr style="background-color: #00ff00; font-weight: bold">
+        <td rowspan="2">Họ và tên<br />Học sinh</td>
+        <td colspan="2">Năm sinh</td>
+        <td rowspan="2">Điểm TB</td>
+        <td rowspan="2">Xếp loại</td>
+      </tr>
+
+      <!-- Hàng con của Năm sinh -->
+      <tr style="background-color: #00ff00; font-weight: bold">
+        <td>Nam</td>
+        <td>Nữ</td>
+      </tr>
+
+      <!-- Nội dung -->
+      <tr>
+        <td style="text-align: left">Lê Thanh Xuân</td>
+        <td></td>
+        <td>1950</td>
+        <td>8.5</td>
+        <td>Giỏi</td>
+      </tr>
+      <tr>
+        <td style="text-align: left">Phan Thế Hạ</td>
+        <td>1985</td>
+        <td></td>
+        <td>6.5</td>
+        <td>Khá</td>
+      </tr>
+      <tr>
+        <td style="text-align: left">Trần Hoài Thu</td>
+        <td>1984</td>
+        <td>1986</td>
+        <td>9.0</td>
+        <td>Xuất Sắc</td>
+      </tr>
+      <tr>
+        <td style="text-align: left">Trương Lưu Đông</td>
+        <td>1981</td>
+        <td></td>
+        <td>6.0</td>
+        <td>Trung Bình</td>
+      </tr>
+      <tr>
+        <td style="text-align: left">Lưu Thế Mạc</td>
+        <td>1985</td>
+        <td></td>
+        <td>4.5</td>
+        <td>Kém</td>
+      </tr>
+
+      <!-- Dòng cuối -->
+      <tr style="background-color: #00ff00; font-weight: bold">
+        <td colspan="3" style="text-align: left">Tổng số học sinh đạt:</td>
+        <td colspan="2">4 Học sinh</td>
+      </tr>
+    </table>
+  </body>
+</html>

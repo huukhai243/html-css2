@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>PHIẾU KHẢO SÁT</title>
+  </head>
+  <body>
+    <form
+      style="
+        width: 700px;
+        margin: 20px auto;
+        font-family: Arial, Helvetica, sans-serif;
+      "
+      oninput="
+        usd.value = income.value;
+        vnd.value = (income.value * 22500).toLocaleString('vi-VN');
+      "
+    >
+      <h2 style="text-align: center; letter-spacing: 1px">PHIẾU KHẢO SÁT</h2>
+
+      <table
+        border="1"
+        cellpadding="6"
+        cellspacing="0"
+        style="border-collapse: collapse; width: 100%"
+      >
+        <tr>
+          <td style="width: 220px">Họ tên</td>
+          <td>
+            <input
+              type="text"
+              name="hoten"
+              required
+              style="width: 98%; box-sizing: border-box"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Màu yêu thích</td>
+          <td>
+            <input
+              type="color"
+              name="mausac"
+              value="#cc0000"
+              style="width: 60px; height: 28px; vertical-align: middle"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ngày sinh</td>
+          <td>
+            <input type="date" name="ngaysinh" required style="width: 200px" />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Email</td>
+          <td>
+            <input
+              type="email"
+              name="email"
+              required
+              placeholder="you@example.com"
+              style="width: 98%; box-sizing: border-box"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ngành nghề</td>
+          <td>
+            <input
+              list="jobs"
+              name="nghenghiep"
+              placeholder="Chọn hoặc nhập"
+              style="width: 98%; box-sizing: border-box"
+            />
+            <datalist id="jobs">
+              <option value="Sinh viên"></option>
+              <option value="Giảng viên"></option>
+              <option value="Kỹ sư"></option>
+              <option value="Nhân viên văn phòng"></option>
+              <option value="Khác"></option>
+            </datalist>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Website</td>
+          <td>
+            <input
+              type="url"
+              name="website"
+              placeholder="https://..."
+              style="width: 98%; box-sizing: border-box"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Con số yêu thích (1–9)</td>
+          <td>
+            <input
+              type="number"
+              name="conso"
+              min="1"
+              max="9"
+              value="8"
+              style="width: 80px"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Thu nhập</td>
+          <td>
+            <div style="display: flex; align-items: center; gap: 10px">
+              <span>100 (USD)</span>
+              <input
+                type="range"
+                id="income"
+                name="income"
+                min="100"
+                max="1000"
+                step="10"
+                value="500"
+                style="flex: 1"
+              />
+              <span>1000 (USD)</span>
+            </div>
+
+            <div style="margin-top: 6px">
+              <span>USD hiện tại: </span>
+              <output name="usd" for="income">500</output>
+              <span> (USD)</span>
+            </div>
+
+            <div style="margin-top: 4px">
+              <em>* tỉ giá 22500</em>
+              <span style="margin-left: 10px">=</span>
+              <strong><output name="vnd">11.250.000</output></strong>
+              <strong> VND</strong>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" style="text-align: center">
+            <input
+              type="submit"
+              value="Gửi đi"
+              style="padding: 6px 14px; margin-right: 8px"
+            />
+            <input type="reset" value="Xóa hết" style="padding: 6px 14px" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Phiếu thăm dò ý kiến</title>
+  </head>
+  <body>
+    <form>
+      <table
+        border="0"
+        cellpadding="10"
+        cellspacing="0"
+        style="margin: 30px auto; border-collapse: collapse; width: 400px"
+      >
+        <tr>
+          <th colspan="2" style="text-align: center">PHIẾU THĂM DÒ Ý KIẾN</th>
+        </tr>
+
+        <tr>
+          <td style="width: 120px">Họ tên</td>
+          <td>
+            <input type="text" name="hoten" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Giới tính</td>
+          <td>
+            <input type="radio" name="gioitinh" value="Nam" checked /> Nam
+            <input type="radio" name="gioitinh" value="Nữ" /> Nữ
+          </td>
+        </tr>
+
+        <tr>
+          <td>Nơi sinh</td>
+          <td>
+            <select name="noisinh" style="width: 200px">
+              <option value="TPHCM">TPHCM</option>
+              <option value="HN">Hà Nội</option>
+              <option value="DN">Đà Nẵng</option>
+              <option value="CT">Cần Thơ</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Sở thích bạn quan tâm</td>
+          <td>
+            <input type="checkbox" name="sothich" value="Facebook" /> Facebook
+            <br />
+            <input type="checkbox" name="sothich" value="Hoctap" /> Học tập
+            <br />
+            <input type="checkbox" name="sothich" value="Docbao" /> Đọc báo
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ý kiến khác</td>
+          <td>
+            <textarea
+              name="ykien"
+              rows="4"
+              cols="30"
+              style="width: 200px; height: 80px"
+            ></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" style="text-align: center">
+            <input type="submit" value="Gửi" style="margin-right: 10px" />
+            <input type="reset" value="Nhập lại" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
